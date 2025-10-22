@@ -1,2 +1,1 @@
-
-print("hello Git, again")
+print("hello Git, new")
